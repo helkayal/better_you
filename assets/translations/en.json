@@ -1,0 +1,232 @@
+{
+  "app": {
+    "name": "Better You"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "reset": "Reset",
+    "done": "Done",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No"
+  },
+  "tabs": {
+    "today": "Today",
+    "all": "All",
+    "daily": "Daily",
+    "weekly": "Weekly",
+    "monthly": "Monthly"
+  },
+  "habits": {
+    "title": "Habits",
+    "add": "Add Habit",
+    "edit": "Edit Habit",
+    "delete": "Delete Habit",
+    "reset_today": "Reset Today",
+    "no_habits": "No habits yet",
+    "start_first_habit": "Start by adding your first habit",
+    "days_label": "Days",
+    "form": {
+      "add_title": "Add Habit",
+      "edit_title": "Edit Habit",
+      "habit_name": "Habit Name",
+      "habit_description": "Add description",
+      "track": "Track",
+      "repeat": "Repeat",
+      "reminder": "Reminder"
+    },
+    "track": {
+      "task": "Task",
+      "amount": "Amount",
+      "time": "Time"
+    },
+    "repeat": {
+      "daily": "Daily",
+      "weekly": "Weekly",
+      "monthly": "Monthly"
+    },
+    "validation": {
+      "name_required": "Habit name is required",
+      "select_day": "Please select a day of the month."
+    },
+    "delete_dialog": {
+      "title": "Delete Habit",
+      "content": "Delete \"{name}\"?\nThis action cannot be undone."
+    },
+    "freq": {
+      "daily": "Daily",
+      "weekly": "Weekly",
+      "custom": "Custom",
+      "every": "Every",
+      "unit": "Unit",
+      "days": "Days",
+      "weeks": "Weeks"
+    },
+    "habit_name": "Habit name",
+    "icon": "Icon",
+    "color": "Color",
+    "frequency": "Frequency",
+    "start_first": "Start by adding your first habit",
+    "deleted": "Habit deleted",
+    "undo": "Undo"
+  },
+  "streak": {
+    "current": "Current Streak",
+    "longest": "Longest Streak",
+    "about_to_break": "About to break",
+    "days": "Days",
+    "total_completed": "Total completed"
+  },
+  "action": {
+    "done": "Done ✓",
+    "min": "min",
+    "times": "times"
+  },
+  "settings": {
+    "title": "Settings",
+    "theme": "Theme",
+    "theme_system": "System",
+    "theme_light": "Light",
+    "theme_dark": "Dark",
+    "week_start": "Week start on",
+    "week_saturday": "Saturday",
+    "week_sunday": "Sunday",
+    "week_monday": "Monday",
+    "sounds": "Sounds",
+    "show_streak": "Show Current Streak",
+    "language": "Change Language",
+    "language_english": "English",
+    "language_arabic": "Arabic"
+  },
+  "notification": {
+    "daily_title": "Daily Reminder",
+    "daily_body": "Time for: {name}",
+    "weekly_title": "Weekly Reminder",
+    "weekly_body": "Time for: {name}",
+    "monthly_title": "Monthly Reminder",
+    "monthly_body": "Time for: {name}",
+    "permission_title": "Notifications Disabled",
+    "permission_message": "Please enable notifications in your device settings to receive habit reminders.",
+    "channel_daily_name": "Daily Habits",
+    "channel_daily_desc": "Reminders for daily habits",
+    "channel_weekly_name": "Weekly Habits",
+    "channel_weekly_desc": "Reminders for weekly habits",
+    "channel_monthly_name": "Monthly Habits",
+    "channel_monthly_desc": "Reminders for monthly habits"
+  },
+  "onboarding": {
+    "title_1": "Build Better Habits",
+    "desc_1": "Create positive daily habits and stay consistent with ease.",
+    "title_2": "Track Your Progress",
+    "desc_2": "Monitor your progress and stay motivated every day.",
+    "title_3": "Achieve Your Goals",
+    "desc_3": "Turn your goals into real achievements step by step.",
+    "skip": "Skip",
+    "next": "Next",
+    "prev": "Prev",
+    "get_started": "Get Started"
+  },
+  "nav": {
+    "habits": "Habits",
+    "goals": "Goals",
+    "stats": "Statistics",
+    "profile": "Profile"
+  },
+  "goals": {
+    "title": "Goals",
+    "noGoalsYet": "No goals yet",
+    "createGoal": "Create your first goal",
+    "target_count": "Target count",
+    "required_field": "This field is required",
+    "add": "Add Goal",
+    "edit": "Edit Goal",
+    "goal_name": "Goal name"
+  },
+  "icons": {
+    "categories": {
+      "activities": "Activities",
+      "health": "Health & Nutrition",
+      "financial": "Financial",
+      "sports": "Sports & Fitness",
+      "productivity": "Productivity",
+      "wellness": "Wellness & Self Care",
+      "social": "Social & Family",
+      "hobbies": "Hobbies & Creativity",
+      "household": "Household & Chores"
+    }
+  },
+  "celebration": {
+    "title": "All Done for Today! 🎉",
+    "subtitle": "You've completed all your habits. Keep it up!"
+  },
+  "menu": {
+    "title": "Menu",
+    "unlock_premium": "Unlock all premium features.",
+    "settings": "Settings",
+    "rate_app": "Rate The App",
+    "share_friends": "Share with friends",
+    "send_feedback": "Send feedback",
+    "privacy_policy": "Privacy policy",
+    "terms_conditions": "Terms of service"
+  },
+  "menu_actions": {
+    "app_store_not_configured": "App Store URL not configured",
+    "could_not_open_store": "Could not open store",
+    "share_message": "Check out {appName}, the best habit tracker! {url}",
+    "could_not_share": "Could not share",
+    "feedback_subject": "{appName} Feedback",
+    "no_email_app": "No email app found",
+    "could_not_open_email": "Could not open email"
+  },
+  "terms": {
+    "termsAcceptanceTitle": "Acceptance of Terms",
+    "termsAcceptanceBody": "By downloading, installing, or using the Better You mobile application (the \"App\"), you agree to be bound by these Terms of Service (\"Terms\"). If you do not agree to these Terms, please do not use the App.",
+    "termsServiceDescriptionTitle": "Description of Service",
+    "termsServiceDescriptionBody": "Better You is a habit-tracking application that allows users to create, track, and manage personal habits with features including progress tracking, streak monitoring, reminders, and calendar visualization. The App is provided by Pasitta Innovations (\"Company,\" \"we,\" \"our,\" or \"us\").",
+    "termsUserResponsibilitiesTitle": "User Responsibilities",
+    "termsUserResponsibilitiesBody": "As a user of the App, you agree to:\n\n• Use the App only for lawful purposes and in accordance with these Terms.\n• Not use the App for any illegal or unauthorized purpose.\n• Not attempt to interfere with the proper functioning of the App.\n• Not reverse engineer, decompile, or disassemble the App.\n• Not use the App to transmit any harmful code or malware.\n• Be responsible for maintaining the confidentiality of your device.",
+    "termsIntellectualPropertyTitle": "Intellectual Property",
+    "termsIntellectualPropertyBody": "The App, including all content, features, and functionality, is owned by Pasitta Innovations and is protected by international copyright, trademark, and other intellectual property laws. You may not reproduce, distribute, modify, create derivative works of, publicly display, or otherwise exploit any part of the App without our prior written consent.",
+    "termsUserContentTitle": "User Content",
+    "termsUserContentBody": "You retain all rights to the habit data and content you create within the App. By using the App, you grant us a non-exclusive, royalty-free license to store and process your content solely for the purpose of providing the App's services. We do not claim ownership of your habit data.",
+    "termsPrivacyTitle": "Privacy",
+    "termsPrivacyBody": "Your use of the App is also governed by our Privacy Policy, which explains how we collect, use, and protect your information. By using the App, you consent to the practices described in the Privacy Policy.",
+    "termsLimitationLiabilityTitle": "Limitation of Liability",
+    "termsLimitationLiabilityBody": "To the maximum extent permitted by applicable law, Pasitta Innovations shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including but not limited to loss of profits, data, use, or goodwill, arising out of or in connection with your use of the App.",
+    "termsDisclaimerWarrantiesTitle": "Disclaimer of Warranties",
+    "termsDisclaimerWarrantiesBody": "The App is provided \"as is\" and \"as available\" without any warranties of any kind, either express or implied. We do not warrant that the App will be uninterrupted, error-free, secure, or free from viruses or other harmful components.",
+    "termsTerminationTitle": "Termination",
+    "termsTerminationBody": "We reserve the right to terminate or suspend your access to the App at any time, without prior notice, for conduct that we believe violates these Terms or is harmful to other users, us, or third parties. Upon termination, your right to use the App will immediately cease.",
+    "termsChangesTermsTitle": "Changes to Terms",
+    "termsChangesTermsBody": "We reserve the right to modify these Terms at any time. We will notify you of material changes by posting the updated Terms within the App. Your continued use of the App after any changes constitutes acceptance of the new Terms.",
+    "termsGoverningLawTitle": "Governing Law",
+    "termsGoverningLawBody": "These Terms shall be governed by and construed in accordance with the laws of the jurisdiction in which Pasitta Innovations is registered, without regard to its conflict of law provisions.",
+    "termsContactInformationTitle": "Contact Information",
+    "termsContactInformationBody": "For any questions about these Terms, please contact us:\n\n• Company: Pasitta Innovations\n• Email: helkayal@pasitta.com\n• Website: www.pasitta.com"
+  },
+  "privacy": {
+    "privacyIntroductionTitle": "Introduction",
+    "privacyIntroductionBody": "Pasitta Innovations (\"we,\" \"our,\" or \"us\") operates the Better You mobile application (the \"App\"). This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our App.",
+    "privacyInformationCollectTitle": "Information We Collect",
+    "privacyInformationCollectBody": "We collect minimal information necessary to provide the habit-tracking service:\n\n• Habit data: names, descriptions, progress, streaks, and reminders you create within the App.\n• Device information: device model, operating system version, and unique device identifiers for notification scheduling.\n• Usage data: app interactions, feature usage, and crash reports to improve the App.\n\nWe do NOT collect:\n• Your name, email address, or any personally identifiable information.\n• Location data.\n• Contacts or social media information.\n• Biometric data.",
+    "privacyHowWeUseTitle": "How We Use Your Information",
+    "privacyHowWeUseBody": "We use the collected information solely for:\n\n• Providing and maintaining the App's core functionality (habit tracking, reminders, progress visualization).\n• Improving and optimizing the App experience.\n• Diagnosing technical issues and fixing bugs.\n• Sending push notifications you have explicitly enabled for habit reminders.",
+    "privacyDataStorageTitle": "Data Storage and Security",
+    "privacyDataStorageBody": "All habit data is stored locally on your device using Hive, an encrypted local database. We do not transmit your habit data to any external servers. We implement industry-standard security measures to protect your information from unauthorized access.",
+    "privacyThirdPartyServicesTitle": "Third-Party Services",
+    "privacyThirdPartyServicesBody": "The App uses the following third-party services that may collect information:\n\n• Google Play Services (Android) – for app distribution and crash reporting.\n• Apple App Store Services (iOS) – for app distribution.\n\nThese services have their own privacy policies governing data collection.",
+    "privacyPushNotificationsTitle": "Push Notifications",
+    "privacyPushNotificationsBody": "If you enable push notifications, we use flutter_local_notifications to schedule and deliver reminders. Notification permissions are requested only when you enable reminders for a habit. You can disable notifications at any time through your device settings.",
+    "privacyDataRetentionTitle": "Data Retention and Deletion",
+    "privacyDataRetentionBody": "Your habit data remains on your device until you delete it. When you delete a habit, all associated progress data is permanently removed. To delete all data, uninstall the App. We do not retain any personal data on our servers.",
+    "privacyChildrenPrivacyTitle": "Children's Privacy",
+    "privacyChildrenPrivacyBody": "The App is not directed to children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal data, please contact us immediately.",
+    "privacyChangesPrivacyPolicyTitle": "Changes to This Privacy Policy",
+    "privacyChangesPrivacyPolicyBody": "We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page. Changes are effective immediately upon posting.",
+    "privacyContactUsTitle": "Contact Us",
+    "privacyContactUsBody": "If you have any questions about this Privacy Policy, please contact us:\n\n• Company: Pasitta Innovations\n• Email: helkayal@pasitta.com\n• Website: www.pasitta.com"
+  }
+}
